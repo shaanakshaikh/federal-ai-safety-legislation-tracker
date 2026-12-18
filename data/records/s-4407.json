@@ -22,11 +22,11 @@
   "sponsor_party": "R",
   "sponsor_state": "TX",
   "committees": [
-    "Senate Commerce, Science, and Transportation"
+    "Commerce, Science, and Transportation Committee"
   ],
   "introduced_date": "2026-04-28",
-  "last_action_date": "2026-08-05",
-  "last_action": "Committee on Commerce, Science, and Transportation. Ordered to be reported with an amendment in the nature of a substitute favorably.",
+  "last_action_date": "2026-12-03",
+  "last_action": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 754.",
   "status": "Committee advanced",
   "status_bucket": "Committee advanced",
   "summary": "Would require family-account controls, parental consent and supervision tools, youth-facing disclosures, and limits on advertising and data practices for covered chatbots.",
@@ -36,8 +36,8 @@
   "congress": 119,
   "session": "119th Congress",
   "congress_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4407",
-  "last_verified_date": "2026-11-10",
-  "verification_level": "Federal bill metadata checked against official GovInfo BILLSTATUS.",
+  "last_verified_date": "2026-12-18",
+  "verification_level": "Bill details updated from Congress.gov on 2026-12-18.",
   "sources": [
     {
       "source_id": "official-congress",
@@ -45,7 +45,7 @@
       "publisher": "Congress.gov",
       "source_type": "official",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4407",
-      "accessed_date": "2026-10-29"
+      "accessed_date": "2026-12-18"
     },
     {
       "source_id": "official-govinfo",
@@ -116,7 +116,18 @@
       "source_ids": [
         "govinfo-billstatus"
       ]
+    },
+    {
+      "claim_id": "automated-objective-metadata",
+      "fields": [
+        "congress",
+        "session"
+      ],
+      "source_ids": [
+        "official-congress"
+      ],
+      "note": "Objective bill details updated from the official Congress.gov data service."
     }
   ],
-  "cosponsor_count": 3
+  "cosponsor_count": 4
 }
