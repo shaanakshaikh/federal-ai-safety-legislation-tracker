@@ -4,25 +4,1478 @@
       "agent_confidence": 0.25,
       "agent_flags": [
         "ai-classification-unavailable",
+        "govinfo-verification-required",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
+      "bill_number": 2152,
+      "bill_type": "hr",
       "classification": "unreviewed",
-      "identifier": "AB 1242",
-      "jurisdiction": "ca",
-      "jurisdiction_level": "state",
-      "matched_queries": [
-        "\"artificial intelligence\""
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
       ],
-      "official_source_required": true,
-      "openstates_id": "ocd-bill/8ae17be4-4104-4d42-8a67-ac4ad681ede7",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/AB1242/",
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 2152",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/2152",
       "requires_human_review": true,
-      "review_status": "unverified_candidate",
-      "session": "20252026",
-      "state": "ca",
-      "title": "Language access."
+      "title": "AI PLAN Act",
+      "update_date": "2026-12-25"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 2290,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr2290enr",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr2290enr"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 2290",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
+      "requires_human_review": true,
+      "title": "World War II Women's Memorial Location Act",
+      "update_date": "2026-12-25"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 2385,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 2385",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
+      "requires_human_review": true,
+      "title": "CREATE AI Act of 2026",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 4465,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr4465enr",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr4465enr"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 4465",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/4465",
+      "requires_human_review": true,
+      "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
+      "update_date": "2026-12-24"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 7273,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr7273enr",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273enr"
+        },
+        {
+          "package_id": "BILLS-119hr7273eh",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273eh"
+        },
+        {
+          "package_id": "BILLS-119hr7273rh",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr7273rh"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 7273",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/7273",
+      "requires_human_review": true,
+      "title": "NASA Authorization Act",
+      "update_date": "2026-12-24"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 8730,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr8730enr",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr8730enr"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 8730",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/8730",
+      "requires_human_review": true,
+      "title": "Connected Vehicle Security Act of 2026",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 8747,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 8747",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/8747",
+      "requires_human_review": true,
+      "title": "K–12 AI Literacy and Readiness Act of 2026",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 8881,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 8881",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/8881",
+      "requires_human_review": true,
+      "title": "SBA Artificial Intelligence Utilization Act of 2026",
+      "update_date": "2026-12-25"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 10044,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 10044",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/10044",
+      "requires_human_review": true,
+      "title": "AI Tax and Work Protection Act",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11046,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11046ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11046ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11046",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11046",
+      "requires_human_review": true,
+      "title": "ROOT CAUSE Act",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11055,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11055",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11055",
+      "requires_human_review": true,
+      "title": "BRIDGE AI Act",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11076,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11076",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11076",
+      "requires_human_review": true,
+      "title": "AI INSIGHT Act",
+      "update_date": "2026-12-21"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11337,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11337",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11337",
+      "requires_human_review": true,
+      "title": "Stop Medical Deepfakes Act",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11339,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11339ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11339ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11339",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11339",
+      "requires_human_review": true,
+      "title": "Data Center Tax Abuse Prevention Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11406,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11406",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11406",
+      "requires_human_review": true,
+      "title": "International Artificial Intelligence Safety Act of 2026",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11424,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11424enr",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424enr"
+        },
+        {
+          "package_id": "BILLS-119hr11424rds",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424rds"
+        },
+        {
+          "package_id": "BILLS-119hr11424eh",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11424eh"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11424",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11424",
+      "requires_human_review": true,
+      "title": "Sam Graves Water Resources Development Act of 2026",
+      "update_date": "2026-12-24"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11453,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11453",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11453",
+      "requires_human_review": true,
+      "title": "AI Safety Commission Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11459,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11459ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11459ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11459",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11459",
+      "requires_human_review": true,
+      "title": "STRIDE Act",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11462,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title",
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11462ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11462ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11462",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11462",
+      "requires_human_review": true,
+      "title": "Tax AI Data Centers Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11466,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11466ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11466ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11466",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11466",
+      "requires_human_review": true,
+      "title": "Everyday Electronics Affordability Act of 2026",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11474,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11474",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11474",
+      "requires_human_review": true,
+      "title": "To establish certain requirements with respect to AI-generated content and to establish the Commission on Artificial Intelligence Transparency, and for other purposes.",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11476,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11476ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11476ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11476",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11476",
+      "requires_human_review": true,
+      "title": "TIDE Act",
+      "update_date": "2026-12-25"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11487,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11487",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11487",
+      "requires_human_review": true,
+      "title": "To direct the Secretary of Energy to publish guidance for electric utilities relating to artificial intelligence and cybersecurity, and to direct the Federal Energy Regulatory Commission to submit a report on applications for incentive-based rate treatments.",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11497,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title",
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11497ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11497ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11497",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11497",
+      "requires_human_review": true,
+      "title": "Federal AI Regulator Act",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11537,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title",
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11537ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11537ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11537",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11537",
+      "requires_human_review": true,
+      "title": "Preventing AI Weapons in Policing Act of 2026",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11545,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11545ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11545ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11545",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11545",
+      "requires_human_review": true,
+      "title": "Future Framework Act",
+      "update_date": "2026-12-25"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11554,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11554",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11554",
+      "requires_human_review": true,
+      "title": "Artificial Intelligence Data Center Energy and Water Transparency Act of 2026",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11558,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11558ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11558ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11558",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11558",
+      "requires_human_review": true,
+      "title": "Privacy Standards for Online Safety Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11563,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11563",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11563",
+      "requires_human_review": true,
+      "title": "Funding for AI Evaluations Act",
+      "update_date": "2026-12-24"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11568,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hr11568ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hr11568ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11568",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11568",
+      "requires_human_review": true,
+      "title": "Data Center Tax Accountability and Disclosure Act of 2026",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11577,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11577",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11577",
+      "requires_human_review": true,
+      "title": "AI Wage Insurance and Worker Transition Act",
+      "update_date": "2026-12-25"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11580,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11580",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11580",
+      "requires_human_review": true,
+      "title": "To prevent foreign adversaries from threatening the national security of the United States by extracting key technical features of closed-source, American-owned artificial intelligence models, and for other purposes.",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11604,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11604",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11604",
+      "requires_human_review": true,
+      "title": "To provide for the retraining and support of workers displaced by automation technologies or artificial intelligence, to require Federal action during periods of elevated unemployment, and for other purposes.",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 11607,
+      "bill_type": "hr",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.R. 11607",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-bill/11607",
+      "requires_human_review": true,
+      "title": "To require agencies to disclose to grant applicants if the agency uses artificial intelligence, to provide a human review if requested, and for other purposes.",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 1705,
+      "bill_type": "hres",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hres1705ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hres1705ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.Res. 1705",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1705",
+      "requires_human_review": true,
+      "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian American community.",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 1710,
+      "bill_type": "hres",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title",
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119hres1710ih",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119hres1710ih"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "H.Res. 1710",
+      "official_url": "https://www.congress.gov/bill/119th-congress/house-resolution/1710",
+      "requires_human_review": true,
+      "title": "Expressing the sense of the House of Representatives that artificial intelligence should be referred to as Synthetic Intelligence, should not be recognized as a legal person and should not hold rights or exercise governmental authority under the Constitution or laws of the United States.",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 3923,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s3923enr",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s3923enr"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 3923",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/3923",
+      "requires_human_review": true,
+      "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+      "update_date": "2026-12-25"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 4774,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 4774",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4774",
+      "requires_human_review": true,
+      "title": "Fraudulent Artificial Intelligence Regulations (FAIR) Elections Act of 2026",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 4938,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s4938rs",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s4938rs"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 4938",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/4938",
+      "requires_human_review": true,
+      "title": "Bycatch Reduction Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5824,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5824",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5824",
+      "requires_human_review": true,
+      "title": "Defense Artificial Intelligence Oversight Act of 2026",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5889,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5889",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5889",
+      "requires_human_review": true,
+      "title": "Moratorium on AI Data Centers Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5896,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title",
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s5896is",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5896is"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5896",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5896",
+      "requires_human_review": true,
+      "title": "Open-Source AI Leadership Act",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5899,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s5899is",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5899is"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5899",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5899",
+      "requires_human_review": true,
+      "title": "Department of Defense Civilian Protection Enhancement Act",
+      "update_date": "2026-12-24"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5918,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s5918is",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5918is"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5918",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5918",
+      "requires_human_review": true,
+      "title": "Pets Over Profits Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5927,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title",
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s5927is",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5927is"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5927",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5927",
+      "requires_human_review": true,
+      "title": "AI Fair Use Clarification Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5928,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5928",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5928",
+      "requires_human_review": true,
+      "title": "Preventing Deepfakes of Intimate Images Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5932,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5932",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5932",
+      "requires_human_review": true,
+      "title": "NIST Nest of AI Expertise Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5953,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title",
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s5953is",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5953is"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5953",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5953",
+      "requires_human_review": true,
+      "title": "Frontier Model Visibility Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 5962,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 5962",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/5962",
+      "requires_human_review": true,
+      "title": "Tax AI Data Centers Act",
+      "update_date": "2026-12-22"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 6032,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 6032",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6032",
+      "requires_human_review": true,
+      "title": "A bill to require reporting to the Energy Information Administration of energy and water consumption by artificial intelligence data centers, and for other purposes.",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 6035,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 6035",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6035",
+      "requires_human_review": true,
+      "title": "A bill to amend the Worker Adjustment and Retraining Notification Act to support workers who are subject to an employment loss and increase visibility of the impact of artificial intelligence on employment, and for other purposes.",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 6062,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 6062",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6062",
+      "requires_human_review": true,
+      "title": "A bill to require private health insurance plans to ensure that licensed health care professionals make adverse benefit determinations using their independent clinical judgment and that such determinations are not issued by, or dictated or determined by the output of, an artificial intelligence system, and for other purposes.",
+      "update_date": "2026-12-18"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 6088,
+      "bill_type": "s",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "govinfo-full-text"
+      ],
+      "govinfo_text_matches": [
+        {
+          "package_id": "BILLS-119s6088cps",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088cps"
+        },
+        {
+          "package_id": "BILLS-119s6088enr",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s6088enr"
+        }
+      ],
+      "jurisdiction_level": "federal",
+      "measure_id": "S. 6088",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-bill/6088",
+      "requires_human_review": true,
+      "title": "Export Controls Modernization Act of 2026",
+      "update_date": "2026-12-24"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 896,
+      "bill_type": "sres",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S.Res. 896",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/896",
+      "requires_human_review": true,
+      "title": "A resolution expressing the sense of the Senate regarding the importance of religious freedom, authoritative texts, and transparency in artificial intelligence systems.",
+      "update_date": "2026-12-23"
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "govinfo-verification-required",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "bill_number": 995,
+      "bill_type": "sres",
+      "classification": "unreviewed",
+      "congress": 119,
+      "discovery_sources": [
+        "congress-title"
+      ],
+      "govinfo_text_matches": [],
+      "jurisdiction_level": "federal",
+      "measure_id": "S.Res. 995",
+      "official_url": "https://www.congress.gov/bill/119th-congress/senate-resolution/995",
+      "requires_human_review": true,
+      "title": "A resolution expressing the sense of the Senate that the taxpayers of the United States must not be responsible for the bailout of artificial intelligence companies, their executives, or their investors, and that Congress must address the warning signs of systemic financial risk.",
+      "update_date": "2026-12-18"
     },
     {
       "agent_confidence": 0.25,
@@ -30,7 +1483,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "AB 1405",
@@ -54,31 +1507,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
-      "automation_workflow": "sunday-discovery",
-      "classification": "unreviewed",
-      "identifier": "AB 1651",
-      "jurisdiction": "ca",
-      "jurisdiction_level": "state",
-      "matched_queries": [
-        "\"artificial intelligence\""
-      ],
-      "official_source_required": true,
-      "openstates_id": "ocd-bill/613de7f6-2621-440f-82e1-6d7d440fb664",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/AB1651/",
-      "requires_human_review": true,
-      "review_status": "unverified_candidate",
-      "session": "20252026",
-      "state": "ca",
-      "title": "State Bar of California: artificial intelligence."
-    },
-    {
-      "agent_confidence": 0.25,
-      "agent_flags": [
-        "ai-classification-unavailable",
-        "official-source-verification-required"
-      ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "AB 1979",
@@ -102,7 +1531,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "AB 2392",
@@ -126,23 +1555,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "AB 2504",
+      "identifier": "AB 2487",
       "jurisdiction": "ca",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/3a6f635d-c983-4bcf-a9bc-1dcc785cad54",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/AB2504/",
+      "openstates_id": "ocd-bill/ff66c287-1cc2-480b-b2e1-5ca50b55f4c8",
+      "openstates_url": "https://openstates.org/ca/bills/20252026/AB2487/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "20252026",
       "state": "ca",
-      "title": "Community colleges: artificial intelligence: pilot program."
+      "title": "Artificial intelligence: education and workforce development."
     },
     {
       "agent_confidence": 0.25,
@@ -150,31 +1579,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
-      "automation_workflow": "sunday-discovery",
-      "classification": "unreviewed",
-      "identifier": "AB 2545",
-      "jurisdiction": "ca",
-      "jurisdiction_level": "state",
-      "matched_queries": [
-        "\"artificial intelligence\""
-      ],
-      "official_source_required": true,
-      "openstates_id": "ocd-bill/ef6a9dc0-cad5-41c2-acf9-e6f2b5f8d8e3",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/AB2545/",
-      "requires_human_review": true,
-      "review_status": "unverified_candidate",
-      "session": "20252026",
-      "state": "ca",
-      "title": "Report: labor force impact: artificial intelligence."
-    },
-    {
-      "agent_confidence": 0.25,
-      "agent_flags": [
-        "ai-classification-unavailable",
-        "official-source-verification-required"
-      ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "AB 2575",
@@ -198,7 +1603,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "AB 2656",
@@ -222,23 +1627,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "AB 412",
+      "identifier": "SB 241",
       "jurisdiction": "ca",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/5a432a34-c0bf-424c-8ac1-17068873f8df",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/AB412/",
+      "openstates_id": "ocd-bill/6085dee3-9bac-4d25-850a-c21c7389f56b",
+      "openstates_url": "https://openstates.org/ca/bills/20252026/SB241/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "20252026",
       "state": "ca",
-      "title": "Generative artificial intelligence: training data: copyrighted materials."
+      "title": "Community colleges: personnel: qualifications."
     },
     {
       "agent_confidence": 0.25,
@@ -246,23 +1651,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 103",
+      "identifier": "SB 253",
       "jurisdiction": "ca",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/51b89fb5-4201-43e0-95ff-00896b9ffee5",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/SB103/",
+      "openstates_id": "ocd-bill/65154d39-d544-4f4e-8283-035c4c431fb0",
+      "openstates_url": "https://openstates.org/ca/bills/20252026/SB253/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "20252026",
       "state": "ca",
-      "title": "Budget Acts of 2022, 2023, and 2024."
+      "title": "State Bar of California."
     },
     {
       "agent_confidence": 0.25,
@@ -270,23 +1675,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1106",
+      "identifier": "SB 295",
       "jurisdiction": "ca",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/5c08e519-4989-46cb-a8c1-84d4c82cf7e5",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/SB1106/",
+      "openstates_id": "ocd-bill/0e764b80-eff7-428b-bf65-b0a0054712e1",
+      "openstates_url": "https://openstates.org/ca/bills/20252026/SB295/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "20252026",
       "state": "ca",
-      "title": "Agentic artificial intelligence."
+      "title": "California Preventing Algorithmic Collusion Act of 2025."
     },
     {
       "agent_confidence": 0.25,
@@ -294,23 +1699,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1159",
+      "identifier": "SB 468",
       "jurisdiction": "ca",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/63399321-7a20-40ac-95c3-98f5df1a9c7e",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/SB1159/",
+      "openstates_id": "ocd-bill/c2bd379f-7a0c-400d-a562-e6735bbfff54",
+      "openstates_url": "https://openstates.org/ca/bills/20252026/SB468/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "20252026",
       "state": "ca",
-      "title": "Artificial intelligence: transparency and governance."
+      "title": "High-risk artificial intelligence systems: duty to protect personal information."
     },
     {
       "agent_confidence": 0.25,
@@ -318,55 +1723,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
-      "automation_workflow": "sunday-discovery",
-      "classification": "unreviewed",
-      "identifier": "SB 361",
-      "jurisdiction": "ca",
-      "jurisdiction_level": "state",
-      "matched_queries": [
-        "\"artificial intelligence\""
-      ],
-      "official_source_required": true,
-      "openstates_id": "ocd-bill/5da43f70-67e6-4205-93a6-f0dc5558696a",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/SB361/",
-      "requires_human_review": true,
-      "review_status": "unverified_candidate",
-      "session": "20252026",
-      "state": "ca",
-      "title": "Data brokers: data collection and deletion."
-    },
-    {
-      "agent_confidence": 0.25,
-      "agent_flags": [
-        "ai-classification-unavailable",
-        "official-source-verification-required"
-      ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
-      "automation_workflow": "sunday-discovery",
-      "classification": "unreviewed",
-      "identifier": "SB 47",
-      "jurisdiction": "ca",
-      "jurisdiction_level": "state",
-      "matched_queries": [
-        "\"artificial intelligence\""
-      ],
-      "official_source_required": true,
-      "openstates_id": "ocd-bill/0bd1edf2-cf59-4720-b9e8-189a4679ec9c",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/SB47/",
-      "requires_human_review": true,
-      "review_status": "unverified_candidate",
-      "session": "20252026",
-      "state": "ca",
-      "title": "February 2025 bar exam: audit."
-    },
-    {
-      "agent_confidence": 0.25,
-      "agent_flags": [
-        "ai-classification-unavailable",
-        "official-source-verification-required"
-      ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 503",
@@ -390,23 +1747,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 57",
+      "identifier": "SB 53",
       "jurisdiction": "ca",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/c84756d8-3906-4ae6-9e06-9b98d210d6f3",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/SB57/",
+      "openstates_id": "ocd-bill/921be457-d273-4be3-9e2d-f0f0314d81b0",
+      "openstates_url": "https://openstates.org/ca/bills/20252026/SB53/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "20252026",
       "state": "ca",
-      "title": "Electrical corporations: data centers: report."
+      "title": "Artificial intelligence models: large developers."
     },
     {
       "agent_confidence": 0.25,
@@ -414,23 +1771,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 833",
+      "identifier": "SB 7",
       "jurisdiction": "ca",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/1d584a54-c6cb-48f4-9d87-38517ddd6cdc",
-      "openstates_url": "https://openstates.org/ca/bills/20252026/SB833/",
+      "openstates_id": "ocd-bill/1f3557aa-f2fd-4634-8692-e938ddb79e14",
+      "openstates_url": "https://openstates.org/ca/bills/20252026/SB7/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "20252026",
       "state": "ca",
-      "title": "Critical infrastructure: artificial intelligence systems: human oversight."
+      "title": "Employment: automated decision systems."
     },
     {
       "agent_confidence": 0.25,
@@ -438,7 +1795,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 903",
@@ -462,7 +1819,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SCR 82",
@@ -486,7 +1843,127 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "classification": "unreviewed",
+      "identifier": "AB 13",
+      "jurisdiction": "ca",
+      "jurisdiction_level": "state",
+      "matched_queries": [
+        "\"artificial intelligence\""
+      ],
+      "official_source_required": true,
+      "openstates_id": "ocd-bill/657077d9-d5d3-4bd5-9982-675244c1273f",
+      "openstates_url": "https://openstates.org/ca/bills/20272028/AB13/",
+      "requires_human_review": true,
+      "review_status": "unverified_candidate",
+      "session": "20272028",
+      "state": "ca",
+      "title": "Pupil instruction: artificial intelligence."
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "classification": "unreviewed",
+      "identifier": "AB 21",
+      "jurisdiction": "ca",
+      "jurisdiction_level": "state",
+      "matched_queries": [
+        "\"artificial intelligence\""
+      ],
+      "official_source_required": true,
+      "openstates_id": "ocd-bill/a03c7b41-a6c6-4adb-ac92-23d75796f9a7",
+      "openstates_url": "https://openstates.org/ca/bills/20272028/AB21/",
+      "requires_human_review": true,
+      "review_status": "unverified_candidate",
+      "session": "20272028",
+      "state": "ca",
+      "title": "Artificial intelligence: audits: assessments."
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "classification": "unreviewed",
+      "identifier": "AB 25",
+      "jurisdiction": "ca",
+      "jurisdiction_level": "state",
+      "matched_queries": [
+        "\"artificial intelligence\""
+      ],
+      "official_source_required": true,
+      "openstates_id": "ocd-bill/5ac1b7ca-128c-402e-a98d-638937b3ded0",
+      "openstates_url": "https://openstates.org/ca/bills/20272028/AB25/",
+      "requires_human_review": true,
+      "review_status": "unverified_candidate",
+      "session": "20272028",
+      "state": "ca",
+      "title": "Worker data: prohibitions: artificial intelligence."
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "classification": "unreviewed",
+      "identifier": "AB 44",
+      "jurisdiction": "ca",
+      "jurisdiction_level": "state",
+      "matched_queries": [
+        "\"artificial intelligence\""
+      ],
+      "official_source_required": true,
+      "openstates_id": "ocd-bill/ffcd10f9-adaf-44b7-b82d-96a99fad62f6",
+      "openstates_url": "https://openstates.org/ca/bills/20272028/AB44/",
+      "requires_human_review": true,
+      "review_status": "unverified_candidate",
+      "session": "20272028",
+      "state": "ca",
+      "title": "Workplace artificial intelligence tools."
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "classification": "unreviewed",
+      "identifier": "AB 98",
+      "jurisdiction": "ca",
+      "jurisdiction_level": "state",
+      "matched_queries": [
+        "\"artificial intelligence\""
+      ],
+      "official_source_required": true,
+      "openstates_id": "ocd-bill/72d9b6f0-d3e3-4c99-87e6-751790824d17",
+      "openstates_url": "https://openstates.org/ca/bills/20272028/AB98/",
+      "requires_human_review": true,
+      "review_status": "unverified_candidate",
+      "session": "20272028",
+      "state": "ca",
+      "title": "Financial institutions: artificial intelligence."
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 25-1153",
@@ -510,7 +1987,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 25-1212",
@@ -534,7 +2011,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 25-1264",
@@ -558,7 +2035,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 25-011",
@@ -582,7 +2059,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 25-022",
@@ -606,7 +2083,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 25-240",
@@ -630,7 +2107,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 25-280",
@@ -654,7 +2131,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 25-288",
@@ -678,7 +2155,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 25-318",
@@ -702,7 +2179,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1008",
@@ -726,7 +2203,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1009",
@@ -750,7 +2227,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 8",
@@ -774,7 +2251,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1030",
@@ -798,7 +2275,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1139",
@@ -822,7 +2299,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1195",
@@ -846,7 +2323,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1255",
@@ -870,7 +2347,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1263",
@@ -894,7 +2371,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1332",
@@ -918,7 +2395,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 102",
@@ -942,7 +2419,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 11",
@@ -966,7 +2443,31 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "classification": "unreviewed",
+      "identifier": "A 11626",
+      "jurisdiction": "ny",
+      "jurisdiction_level": "state",
+      "matched_queries": [
+        "\"artificial intelligence\""
+      ],
+      "official_source_required": true,
+      "openstates_id": "ocd-bill/912ce725-64e5-4a05-a698-349b9e1558fe",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A11626/",
+      "requires_human_review": true,
+      "review_status": "unverified_candidate",
+      "session": "2025-2026",
+      "state": "ny",
+      "title": "Enacts the \"options for search listing act\""
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "A 11636",
@@ -990,23 +2491,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 11662",
+      "identifier": "A 1332",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/db6da84f-e7c3-42a1-9904-d02fc83ed332",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A11662/",
+      "openstates_id": "ocd-bill/ef9e58d0-9d32-4744-958f-505c7f2b3f7e",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A1332/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to human-led instruction and artificial intelligence in schools"
+      "title": "Relates to creating a state office of algorithmic innovation"
     },
     {
       "agent_confidence": 0.25,
@@ -1014,23 +2515,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 11669",
+      "identifier": "A 235",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/fa3ff832-f8b2-4f79-a24f-c974c2c231d4",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A11669/",
+      "openstates_id": "ocd-bill/358fa30b-95ed-4461-b3f5-b55056e2dba0",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A235/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Enacts the \"Fostering Optimal Classroom Use of Screens (FOCUS) act\" to limit use of internet enabled devices and prioritize non-digital teaching methods"
+      "title": "Relates to unauthorized depictions of public officials generated by artificial intelligence"
     },
     {
       "agent_confidence": 0.25,
@@ -1038,23 +2539,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 11684",
+      "identifier": "A 3327",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/6d137bdb-8f74-4192-a4cb-878d7212dffa",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A11684/",
+      "openstates_id": "ocd-bill/ca1f6259-e571-4ed7-9b97-ab52e8ab3414",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A3327/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to the disclosure of artificial intelligence use in floor statements and debate by members of the legislature"
+      "title": "Relates to political communication utilizing artificial intelligence"
     },
     {
       "agent_confidence": 0.25,
@@ -1062,23 +2563,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 11693",
+      "identifier": "A 3361",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/dacc22a6-451c-4583-8959-b6b8af49d8e4",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A11693/",
+      "openstates_id": "ocd-bill/fe305d18-df97-424c-a6b6-74d7b3bebfa1",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A3361/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to humanoid robots and artificial intelligence avatars in instructional settings"
+      "title": "Creates a temporary state commission to study and investigate how to regulate artificial intelligence, robotics and automation"
     },
     {
       "agent_confidence": 0.25,
@@ -1086,23 +2587,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 11723",
+      "identifier": "A 3719",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/6a2a2275-e154-4907-a9c5-070ef4951148",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A11723/",
+      "openstates_id": "ocd-bill/5f23af9b-08e6-4f93-967b-35c358e58dfd",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A3719/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to the use of artificial intelligence and attorney-client privilege and work product"
+      "title": "Enacts the robot tax act; imposes a tax on certain businesses when people are displaced from their employment due to certain technologies"
     },
     {
       "agent_confidence": 0.25,
@@ -1110,23 +2611,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 3929",
+      "identifier": "A 3930",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/fb45c38c-c719-4863-8fb1-ab70c94a1e84",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A3929/",
+      "openstates_id": "ocd-bill/8aec909e-be83-44cf-a6d4-b78e8fe5206f",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A3930/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Requires disclosure of social media posts that are paid for by a campaign"
+      "title": "Regulates the use of artificial intelligence in aiding decisions on rental housing and loans"
     },
     {
       "agent_confidence": 0.25,
@@ -1134,23 +2635,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 6578",
+      "identifier": "A 5827",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/7ab433b3-6101-4602-ae27-7d4110ca0488",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A6578/",
+      "openstates_id": "ocd-bill/ab9658ea-fc16-4799-83e2-c989e6127b21",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A5827/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Establishes the artificial intelligence training data transparency act"
+      "title": "Relates to data privacy protection; establishes the privacy and security victims relief fund"
     },
     {
       "agent_confidence": 0.25,
@@ -1158,23 +2659,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 768",
+      "identifier": "A 6293",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/c38f6d0c-8edf-489a-989f-6a69e88c4e3d",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A768/",
+      "openstates_id": "ocd-bill/be117df2-2d95-46d2-bd86-09030d447e17",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A6293/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Enacts the \"New York artificial intelligence consumer protection act\""
+      "title": "Establishes the crime of aggravated harassment by means of electronic or digital communication and provides for a private right of action for the unlawful dissemination or publication of deep fakes"
     },
     {
       "agent_confidence": 0.25,
@@ -1182,7 +2683,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "A 8884",
@@ -1206,23 +2707,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "A 9106",
+      "identifier": "A 9091",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/282eebb1-68ae-4c3b-8997-9a18efd085de",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A9106/",
+      "openstates_id": "ocd-bill/7f8bab87-4e61-423b-bd8e-436040bf91ff",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A9091/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Regulates the use of artificial intelligence in the provision of therapy or psychotherapy services"
+      "title": "Requires search engines inform users when showing information which was generated using artificial intelligence"
     },
     {
       "agent_confidence": 0.25,
@@ -1230,23 +2731,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 10671",
+      "identifier": "A 9642",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/9511b40a-3259-4f76-b6a1-45af58132860",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S10671/",
+      "openstates_id": "ocd-bill/48fa609c-16e7-44a4-8254-3cb19e21fa70",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A9642/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to humanoid robots and artificial intelligence avatars in instructional settings"
+      "title": "Requires the registration of data brokers and establishing a data deletion mechanism for consumers"
     },
     {
       "agent_confidence": 0.25,
@@ -1254,23 +2755,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 10675",
+      "identifier": "A 9654",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/0775fdfb-362e-44a1-872a-2090f74a41ee",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S10675/",
+      "openstates_id": "ocd-bill/8463d503-3aff-4de0-b467-fd03f1a02a11",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/A9654/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Imposes liability for damages caused by a chatbot impersonating certain licensed professionals"
+      "title": "Enacts the New York Artificial Intelligence Civil Rights Act"
     },
     {
       "agent_confidence": 0.25,
@@ -1278,23 +2779,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 10685",
+      "identifier": "J 1748",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/27cc800d-4294-402f-b257-02fb541a7643",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S10685/",
+      "openstates_id": "ocd-bill/84e306b2-6cfe-4490-85ab-6fb72ee4229d",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/J1748/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Enacts the \"Fostering Optimal Classroom Use of Screens (FOCUS) act\" to limit use of internet enabled devices and prioritize non-digital teaching methods"
+      "title": "Commemorating the 25th Anniversary of Assured Information Security"
     },
     {
       "agent_confidence": 0.25,
@@ -1302,23 +2803,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 10692",
+      "identifier": "J 2160",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/6f16dc90-32f9-4c69-b998-111e0bea1e5b",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S10692/",
+      "openstates_id": "ocd-bill/036e5add-3d4b-452c-8c5a-f13319bfd106",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/J2160/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to the disclosure of artificial intelligence use in floor statements and debate by members of the legislature"
+      "title": "Honoring Dyan Ducharme upon the occasion of her designation for special recognition by Residents Forward on June 4, 2026"
     },
     {
       "agent_confidence": 0.25,
@@ -1326,23 +2827,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 10696",
+      "identifier": "J 290",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/bb677c8e-36be-4619-87df-617175c9cd82",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S10696/",
+      "openstates_id": "ocd-bill/cd938c79-d14f-4112-9c35-7a5eed560abc",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/J290/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to the crime of promoting an obscene sexual performance by a child"
+      "title": "Honoring Kenneth Reece upon the occasion of his designation for special recognition at the Young, Gifted, and Black Entrepreneurial Awards 20th Anniversary Gala on February 26, 2025"
     },
     {
       "agent_confidence": 0.25,
@@ -1350,23 +2851,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 10701",
+      "identifier": "S 2487",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/ccefa59d-0975-4d46-9ddc-c07adf3726af",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S10701/",
+      "openstates_id": "ocd-bill/d5cf66ef-0d30-48af-a2b3-9086ec9fd1ce",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S2487/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Enacts the technical evaluation, risk monitoring, incident notification, AI testing, oversight, and response act or the TERMINATOR Act"
+      "title": "Enacts the New York artificial intelligence ethics commission act"
     },
     {
       "agent_confidence": 0.25,
@@ -1374,23 +2875,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 7691",
+      "identifier": "S 5668",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/26cd873e-f021-4e1f-90e0-c41e50c39f01",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S7691/",
+      "openstates_id": "ocd-bill/9c83e4d2-1cf0-4e76-a067-384d56879ab4",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S5668/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Establishes the Artificial Intelligence Literacy Act"
+      "title": "Relates to liability for misleading, incorrect, contradictory or harmful information provided to a user by a chatbot"
     },
     {
       "agent_confidence": 0.25,
@@ -1398,23 +2899,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 7892",
+      "identifier": "S 6955",
       "jurisdiction": "ny",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/6301143e-4971-4cac-a984-501e6ac692a4",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S7892/",
+      "openstates_id": "ocd-bill/f8b5d499-3d61-487a-bdac-b0b10938cf49",
+      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S6955/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "2025-2026",
       "state": "ny",
-      "title": "Relates to directing the commissioner of education to make recommendations to the board of regents regarding the incorporation of instruction in artificial intelligence system literacy into the school curriculum"
+      "title": "Establishes the artificial intelligence training data transparency act"
     },
     {
       "agent_confidence": 0.25,
@@ -1422,23 +2923,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "S 9819",
-      "jurisdiction": "ny",
+      "identifier": "HB 1299",
+      "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/44e35dec-96d8-45e0-9cb2-2526819ce408",
-      "openstates_url": "https://openstates.org/ny/bills/2025-2026/S9819/",
+      "openstates_id": "ocd-bill/c0db97b1-e2a3-4050-a3ba-6975d2f389d7",
+      "openstates_url": "https://openstates.org/tn/bills/114/HB1299/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "2025-2026",
-      "state": "ny",
-      "title": "Directs the department of labor to conduct a study on the effects of artificial intelligence on job losses in the state"
+      "session": "114",
+      "state": "tn",
+      "title": "Criminal Offenses - As enacted, creates a civil and criminal action for individuals who are the subject of an intimate digital depiction that is intentionally disclosed without the individual's consent under certain circumstances. - Amends TCA Title 28 and Title 39, Chapter 17."
     },
     {
       "agent_confidence": 0.25,
@@ -1446,7 +2947,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 1409",
@@ -1470,23 +2971,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 1946",
+      "identifier": "HB 1455",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/067d5da5-ca20-4860-8158-0f8d3673fbc1",
-      "openstates_url": "https://openstates.org/tn/bills/114/HB1946/",
+      "openstates_id": "ocd-bill/4a5b1901-26e1-46d8-8be9-a229663683e5",
+      "openstates_url": "https://openstates.org/tn/bills/114/HB1455/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Consumer Protection - As enacted, requires the Tennessee advisory commission on intergovernmental relations (TACIR) to conduct a study of the potential regulation of artificial intelligence systems and generative artificial intelligence chatbots in this state. - Amends TCA Title 29; Title 37 and Title 47."
+      "title": "Computers and Electronic Processing - As enacted, requires TACIR to study artificial intelligence and submit a report to the governor and both speakers by January 31, 2027. - Amends TCA Title 29; Title 33; Title 39 and Title 47."
     },
     {
       "agent_confidence": 0.25,
@@ -1494,23 +2995,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 1951",
+      "identifier": "HB 1898",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/435aa469-d9be-4b20-b50f-2af3259efa13",
-      "openstates_url": "https://openstates.org/tn/bills/114/HB1951/",
+      "openstates_id": "ocd-bill/c75a4f59-c0fd-4cf1-a390-e1b981dd8c01",
+      "openstates_url": "https://openstates.org/tn/bills/114/HB1898/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Criminal Offenses - As enacted, enacts the \"Grace Anne Sparks Coercive Suicide Prevention Law of 2026.\" - Amends TCA Title 39."
+      "title": "Safety - As introduced, enacts the \"Artificial Intelligence Public Safety and Child Protection Transparency Act.\" - Amends TCA Title 4; Title 10, Chapter 7; Title 47; Title 58 and Title 68."
     },
     {
       "agent_confidence": 0.25,
@@ -1518,7 +3019,31 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
+      "automation_workflow": "sunday-discovery",
+      "classification": "unreviewed",
+      "identifier": "HB 2619",
+      "jurisdiction": "tn",
+      "jurisdiction_level": "state",
+      "matched_queries": [
+        "\"artificial intelligence\""
+      ],
+      "official_source_required": true,
+      "openstates_id": "ocd-bill/92c4824e-28a1-49bd-9e9a-97909dfd942d",
+      "openstates_url": "https://openstates.org/tn/bills/114/HB2619/",
+      "requires_human_review": true,
+      "review_status": "unverified_candidate",
+      "session": "114",
+      "state": "tn",
+      "title": "Insurance Companies, Agents, Brokers, Policies - As introduced, establishes the Tennessee commission of insurance review; prohibits a health insurance entity from offering or maintaining a health benefit plan that uses downcoding in a manner that prevents the provider from collecting the fee for actual services performed either from the health benefit plan or the patient; makes other changes related to health insurance and health insurers. - Amends TCA Title 4; Title 8; Title 56 and Title 71."
+    },
+    {
+      "agent_confidence": 0.25,
+      "agent_flags": [
+        "ai-classification-unavailable",
+        "official-source-verification-required"
+      ],
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 2631",
@@ -1542,7 +3067,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 545",
@@ -1566,7 +3091,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 825",
@@ -1590,7 +3115,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "HB 849",
@@ -1614,23 +3139,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HJR 1548",
+      "identifier": "HB 933",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/e03be5a1-1a23-496e-8678-d7abf7d9287e",
-      "openstates_url": "https://openstates.org/tn/bills/114/HJR1548/",
+      "openstates_id": "ocd-bill/0d0ed394-fdcd-4a88-924a-13fa9c24b0ea",
+      "openstates_url": "https://openstates.org/tn/bills/114/HB933/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Memorials, Recognition - CodeCrew of Memphis -"
+      "title": "Education, Dept. of - As introduced, requires the department to establish and administer a three-year artificial intelligence weapons detection system grant pilot program to award grants to eligible LEAs for the purchase of artificial intelligence weapons detection systems for schools without an artificial intelligence weapons detection system. - Amends TCA Title 49."
     },
     {
       "agent_confidence": 0.25,
@@ -1638,23 +3163,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1362",
+      "identifier": "SB 1346",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/e4113ca4-e358-478e-a743-0b2c8b5d54b4",
-      "openstates_url": "https://openstates.org/tn/bills/114/SB1362/",
+      "openstates_id": "ocd-bill/991ecb87-ea57-4ca2-b6e9-d6b771588e07",
+      "openstates_url": "https://openstates.org/tn/bills/114/SB1346/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Boards and Commissions - As introduced, provides for a new definition for the term \"artificial intelligence\" for the Tennessee artificial intelligence advisory council act; expands, from 24 to at least 24 and at most 27, the number of members on the council; directs the council to make various other changes. - Amends TCA Title 4, Chapter 3, Part 31."
+      "title": "Criminal Offenses - As enacted, creates a civil and criminal action for individuals who are the subject of an intimate digital depiction that is intentionally disclosed without the individual's consent under certain circumstances. - Amends TCA Title 28 and Title 39, Chapter 17."
     },
     {
       "agent_confidence": 0.25,
@@ -1662,31 +3187,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
-      "automation_workflow": "sunday-discovery",
-      "classification": "unreviewed",
-      "identifier": "SB 1431",
-      "jurisdiction": "tn",
-      "jurisdiction_level": "state",
-      "matched_queries": [
-        "\"artificial intelligence\""
-      ],
-      "official_source_required": true,
-      "openstates_id": "ocd-bill/6e8d5eeb-3d9b-4ec1-9a8a-01a1af551597",
-      "openstates_url": "https://openstates.org/tn/bills/114/SB1431/",
-      "requires_human_review": true,
-      "review_status": "unverified_candidate",
-      "session": "114",
-      "state": "tn",
-      "title": "Appropriations - As enacted, makes appropriations for the fiscal years beginning July 1, 2024, and July 1, 2025.  -"
-    },
-    {
-      "agent_confidence": 0.25,
-      "agent_flags": [
-        "ai-classification-unavailable",
-        "official-source-verification-required"
-      ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 1493",
@@ -1710,23 +3211,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1580",
+      "identifier": "SB 1700",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/74db300e-bf90-4822-8c96-df3d9bd16958",
-      "openstates_url": "https://openstates.org/tn/bills/114/SB1580/",
+      "openstates_id": "ocd-bill/804f2611-e8b9-4097-b412-81dc21bc2350",
+      "openstates_url": "https://openstates.org/tn/bills/114/SB1700/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Health Care - As enacted, prohibits a person from developing or deploying an artificial intelligence system that advertises or represents to the public that such system is or is able to act as a qualified mental health professional.  - Amends TCA Title 33; Title 47 and Title 63."
+      "title": "Consumer Protection - As enacted, requires the Tennessee advisory commission on intergovernmental relations (TACIR) to conduct a study of the potential regulation of artificial intelligence systems and generative artificial intelligence chatbots in this state. - Amends TCA Title 29; Title 37 and Title 47."
     },
     {
       "agent_confidence": 0.25,
@@ -1734,7 +3235,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 1815",
@@ -1758,23 +3259,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1998",
+      "identifier": "SB 2171",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/e75b7972-296f-43ff-b011-6896805a78e9",
-      "openstates_url": "https://openstates.org/tn/bills/114/SB1998/",
+      "openstates_id": "ocd-bill/aa895c32-b15a-4aaf-8aac-72d5a163d0d8",
+      "openstates_url": "https://openstates.org/tn/bills/114/SB2171/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Consumer Protection - As introduced, requires certain food retail establishments to use a nondigital presentation of price; prohibits a food retail establishment from using personalized algorithmic pricing; makes other changes related to food retail establishments. - Amends TCA Title 47 and Title 53."
+      "title": "Safety - As introduced, enacts the \"Artificial Intelligence Public Safety and Child Protection Transparency Act.\" - Amends TCA Title 4; Title 10, Chapter 7; Title 47; Title 58 and Title 68."
     },
     {
       "agent_confidence": 0.25,
@@ -1782,23 +3283,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 2071",
+      "identifier": "SB 2690",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/97fdd942-b366-437d-aff6-4ff9e8f81ef9",
-      "openstates_url": "https://openstates.org/tn/bills/114/SB2071/",
+      "openstates_id": "ocd-bill/666fa2c6-d2cb-4627-9c91-8991c99cfcdc",
+      "openstates_url": "https://openstates.org/tn/bills/114/SB2690/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Consumer Protection - As introduced, prohibits a person from requiring another to use programmable money for a transaction; prohibits an issuer of programmable money from denying a transaction based upon certain factors; requires an issuer of programmable money that denies a transaction to provide reasons for the denial to the affected party upon request; designates violations to be violations of the Consumer Protection Act of 1977 and provides for other forms of relief and enforcement. - Amends TCA Title 47."
+      "title": "Appropriations - As enacted, makes appropriations for the fiscal years beginning July 1, 2025, and July 1, 2026. -"
     },
     {
       "agent_confidence": 0.25,
@@ -1806,23 +3307,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 2618",
+      "identifier": "SB 677",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/eb0fd47a-8184-4dc0-b8a0-1c45b9dedd61",
-      "openstates_url": "https://openstates.org/tn/bills/114/SB2618/",
+      "openstates_id": "ocd-bill/df2c0fb0-c75f-43de-9004-e18649109c50",
+      "openstates_url": "https://openstates.org/tn/bills/114/SB677/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
       "session": "114",
       "state": "tn",
-      "title": "Computers and Electronic Processing - As introduced, requires the joint chairs of the artificial intelligence advisory council to publish their annual findings regarding the economic, labor, and ethical impacts of artificial intelligence on an appropriate page of the general assembly's website, in addition to the existing requirement to submit these reports to the governor and legislative speakers. - Amends TCA Title 4; Title 10; Title 16; Title 36; Title 37; Title 38; Title 39; Title 40; Title 45; Title 47; Title 48; Title 49; Title 53; Title 63; Title 67; Title 68 and Title 71."
+      "title": "Education, Dept. of - As enacted, requires the department to provide at least one professional development course that provides asynchronous instruction on the use of artificial intelligence in the classroom and that is made available, at no cost, to teachers in grades 6-12; requires such teachers to complete at least one department-approved professional development course on the use of artificial intelligence in the classroom by the later of August 1, 2028, or within two years of becoming licensed as a teacher in this state. - Amends TCA Title 49."
     },
     {
       "agent_confidence": 0.25,
@@ -1830,31 +3331,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
-      "automation_workflow": "sunday-discovery",
-      "classification": "unreviewed",
-      "identifier": "SB 2681",
-      "jurisdiction": "tn",
-      "jurisdiction_level": "state",
-      "matched_queries": [
-        "\"artificial intelligence\""
-      ],
-      "official_source_required": true,
-      "openstates_id": "ocd-bill/2633be25-39d6-4451-84fd-60466155a546",
-      "openstates_url": "https://openstates.org/tn/bills/114/SB2681/",
-      "requires_human_review": true,
-      "review_status": "unverified_candidate",
-      "session": "114",
-      "state": "tn",
-      "title": "Energy - As introduced, enacts the \"Bring Your Own Generation Act.\" - Amends TCA Section 39-17-1002; Section 67-6-102 and Title 68."
-    },
-    {
-      "agent_confidence": 0.25,
-      "agent_flags": [
-        "ai-classification-unavailable",
-        "official-source-verification-required"
-      ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 811",
@@ -1878,7 +3355,7 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
       "identifier": "SB 837",
@@ -1902,23 +3379,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SJR 1104",
+      "identifier": "HB 21",
       "jurisdiction": "tn",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/99f72b65-f9b1-4c35-a2c4-68e6449c0a85",
-      "openstates_url": "https://openstates.org/tn/bills/114/SJR1104/",
+      "openstates_id": "ocd-bill/1845afd0-f812-4d0d-a69a-6af5fc2a3647",
+      "openstates_url": "https://openstates.org/tn/bills/115/HB21/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "114",
+      "session": "115",
       "state": "tn",
-      "title": "Memorials, Recognition - Dr. Chelsea T. Dowell -"
+      "title": "Consumer Protection - As introduced, prohibits an entity from setting the price of a specific good or service using personalized algorithmic pricing; designates a violation as an unfair or deceptive act or practice affecting trade or commerce in violation of the Tennessee Consumer Protection Act of 1977; exempts certain entities from the prohibition. - Amends TCA Title 47, Chapter 18, Part 1."
     },
     {
       "agent_confidence": 0.25,
@@ -1926,23 +3403,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 142",
+      "identifier": "HB 1201",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/ce73d65e-85c0-461f-a403-363d077bd2f7",
-      "openstates_url": "https://openstates.org/tx/bills/891/HB142/",
+      "openstates_id": "ocd-bill/da8a56c1-e9d7-4501-8a15-cdbf3692332d",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB1201/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "891",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to required disclosures on certain political advertising that contains altered media; creating a criminal offense."
+      "title": "Relating to required reporting of rogue artificial intelligence incidents; authorizing civil penalties."
     },
     {
       "agent_confidence": 0.25,
@@ -1950,23 +3427,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 167",
+      "identifier": "HB 1272",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/759b16d5-b1a0-4a60-9a7f-de725aad8f48",
-      "openstates_url": "https://openstates.org/tx/bills/891/HB167/",
+      "openstates_id": "ocd-bill/43e6c10d-7664-4412-bd54-077785263066",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB1272/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "891",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the use of artificial intelligence to score constructed responses on assessment instruments administered to public school students."
+      "title": "Relating to the public disclosure of local economic development agreements involving data centers."
     },
     {
       "agent_confidence": 0.25,
@@ -1974,23 +3451,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 148",
+      "identifier": "HB 1273",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/14f3081c-7e0b-44f3-9ca4-7e2123462f82",
-      "openstates_url": "https://openstates.org/tx/bills/892/HB148/",
+      "openstates_id": "ocd-bill/5391ea4b-61fd-463c-abc3-446d3bf0932a",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB1273/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "892",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the use of artificial intelligence to score constructed responses on assessment instruments administered to public school students."
+      "title": "Relating to the siting, construction, permitting, and operation of certain data centers; requiring local option elections; imposing a temporary moratorium; establishing an annual payments to county residents; repealing certain tax exemptions; providing civil penalties."
     },
     {
       "agent_confidence": 0.25,
@@ -1998,23 +3475,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 149",
+      "identifier": "HB 1489",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/cd2e5c71-4a07-4536-8d1c-dfc2444caa74",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HB149/",
+      "openstates_id": "ocd-bill/994a4d38-45bd-4da4-9ace-aeb1f25ae345",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB1489/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to regulation of the use of artificial intelligence systems in this state; providing civil penalties."
+      "title": "Relating to requiring a permit issued by the Texas Commission on Environmental Quality for the construction of a large data center."
     },
     {
       "agent_confidence": 0.25,
@@ -2022,23 +3499,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 2818",
+      "identifier": "HB 1514",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/84a8c9a5-0655-4325-81a2-0f6bfea9c618",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HB2818/",
+      "openstates_id": "ocd-bill/5b470ee1-a252-465a-a81c-55724075a424",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB1514/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the artificial intelligence division within the Department of Information Resources."
+      "title": "Relating to the venue for the prosecution of certain criminal offenses involving online activities with minors or acts of public indecency affecting minors or children."
     },
     {
       "agent_confidence": 0.25,
@@ -2046,23 +3523,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 3512",
+      "identifier": "HB 268",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/ac62e635-5d36-43c0-96e5-2fbf0d0d6afa",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HB3512/",
+      "openstates_id": "ocd-bill/8a5cbada-74c7-4974-b71e-5d1c7bacaabb",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB268/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to artificial intelligence training programs for certain employees and officials of state agencies and local governments."
+      "title": "Relating to digital citizenship instruction in public schools."
     },
     {
       "agent_confidence": 0.25,
@@ -2070,23 +3547,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 366",
+      "identifier": "HB 280",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/7d8daa04-f450-419c-bba8-bd58def4b8fa",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HB366/",
+      "openstates_id": "ocd-bill/79c19814-1bfe-40a6-9157-da7425fab559",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB280/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to required disclosures on certain political advertising that contains altered media; creating a criminal offense."
+      "title": "Relating to a prohibition on the use of certain personalized dynamic pricing models by a business in this state."
     },
     {
       "agent_confidence": 0.25,
@@ -2094,23 +3571,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 4437",
+      "identifier": "HB 561",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/6093e43e-81e0-41d0-89dd-10fc3a9ed087",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HB4437/",
+      "openstates_id": "ocd-bill/e2d96f16-5d28-4372-a0cb-264957ef7517",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB561/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to a requirement that the Department of Information Resources implement and develop a system and database to authenticate and track certain digital content."
+      "title": "Relating to cybersecurity safeguards, required contractual protections, and civil remedies for certain commercial agreements involving artificial intelligence vendors."
     },
     {
       "agent_confidence": 0.25,
@@ -2118,23 +3595,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 449",
+      "identifier": "HB 605",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/90040494-242a-4398-a405-c9d9096f78da",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HB449/",
+      "openstates_id": "ocd-bill/3fc358e4-857a-444c-acf5-0e377008a575",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB605/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the unlawful production or distribution of sexually explicit media using deep fake technology."
+      "title": "Relating to the establishment of the Texas Department of Artificial Intelligence and oversight of artificial intelligence systems used by state agencies."
     },
     {
       "agent_confidence": 0.25,
@@ -2142,23 +3619,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HB 581",
+      "identifier": "HB 732",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/b6a5b5f4-f490-4647-8950-fa5252dd5a7c",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HB581/",
+      "openstates_id": "ocd-bill/257f8fb4-8fce-4c36-94a1-49ae3d9e6a77",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB732/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the creation of artificial sexual material harmful to minors."
+      "title": "Relating to the ineligibility of certain data centers for state and local economic development incentives."
     },
     {
       "agent_confidence": 0.25,
@@ -2166,23 +3643,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HCR 79",
+      "identifier": "HB 734",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/57feb813-9629-43cb-9d9b-4e8e23a130cd",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HCR79/",
+      "openstates_id": "ocd-bill/63ca05b7-dcc5-4fa0-8b5d-ccc2aa4b9325",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB734/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Urging Congress to propose and send to the states for ratification a constitutional amendment to clarify that the states and Congress may reasonably regulate and limit the spending of money to influence campaigns, elections, or ballot measures."
+      "title": "Relating to the public disclosure of local economic development agreements involving data centers."
     },
     {
       "agent_confidence": 0.25,
@@ -2190,23 +3667,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HR 1329",
+      "identifier": "HB 813",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/784242da-1092-4b6b-a502-d802af20d139",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HR1329/",
+      "openstates_id": "ocd-bill/e79acced-336b-406b-87ef-4edc984e7f7a",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB813/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Congratulating Dr. Van Davis on his induction into the Texas Digital Learning Association Hall of Fame."
+      "title": "Relating to bullying and cyberbullying in public schools."
     },
     {
       "agent_confidence": 0.25,
@@ -2214,23 +3691,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "HR 1460",
+      "identifier": "HB 909",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/ae970c88-553d-4551-bc41-334a96044d71",
-      "openstates_url": "https://openstates.org/tx/bills/89R/HR1460/",
+      "openstates_id": "ocd-bill/bf6ae7b5-a053-4867-b73c-227360d3435a",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB909/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Commemorating the 50th anniversary of The Energy Council."
+      "title": "Relating to cyber safety instruction for public school students."
     },
     {
       "agent_confidence": 0.25,
@@ -2238,23 +3715,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1188",
+      "identifier": "HB 929",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/0d1f0db7-890a-4c39-abfa-fa91b8fbad31",
-      "openstates_url": "https://openstates.org/tx/bills/89R/SB1188/",
+      "openstates_id": "ocd-bill/513ed8f3-f771-459d-b7ef-6803979ddf65",
+      "openstates_url": "https://openstates.org/tx/bills/90R/HB929/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to electronic health record requirements; authorizing a civil penalty."
+      "title": "Relating to a disclosure of the use of generative artificial intelligence in certain political advertising; providing a civil penalty."
     },
     {
       "agent_confidence": 0.25,
@@ -2262,23 +3739,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1621",
+      "identifier": "SB 100",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/431b7bfc-1762-4b89-b03c-83bc17307e21",
-      "openstates_url": "https://openstates.org/tx/bills/89R/SB1621/",
+      "openstates_id": "ocd-bill/502810c0-9bfe-4d20-8c77-7893dc771f41",
+      "openstates_url": "https://openstates.org/tx/bills/90R/SB100/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to prosecution and punishment of certain criminal offenses prohibiting sexually explicit visual material involving depictions of children, computer-generated children, or other persons; creating criminal offenses; increasing criminal penalties."
+      "title": "Relating to bullying and cyberbullying in public schools."
     },
     {
       "agent_confidence": 0.25,
@@ -2286,23 +3763,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 1964",
+      "identifier": "SB 296",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/4a575e7a-e109-40d0-b338-1fd900179dcd",
-      "openstates_url": "https://openstates.org/tx/bills/89R/SB1964/",
+      "openstates_id": "ocd-bill/e61c1088-6232-40dd-89aa-126ef8a74d8e",
+      "openstates_url": "https://openstates.org/tx/bills/90R/SB296/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the regulation and use of artificial intelligence systems and the management of data by governmental entities."
+      "title": "Relating to the siting, construction, permitting, and operation of certain data centers; requiring local option elections; imposing a temporary moratorium; establishing an annual payments to county residents; repealing certain tax exemptions; providing civil penalties."
     },
     {
       "agent_confidence": 0.25,
@@ -2310,23 +3787,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 20",
+      "identifier": "SB 481",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/f3d12d35-3ff2-4277-9ae9-de32012add5d",
-      "openstates_url": "https://openstates.org/tx/bills/89R/SB20/",
+      "openstates_id": "ocd-bill/bd3045d9-b2a4-4385-8cb1-395bd614324c",
+      "openstates_url": "https://openstates.org/tx/bills/90R/SB481/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the creation of the criminal offense of possession, promotion, or production of certain obscene visual material appearing to depict a child."
+      "title": "Relating to health care provider use of artificial intelligence systems for health care service billing."
     },
     {
       "agent_confidence": 0.25,
@@ -2334,23 +3811,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 2373",
+      "identifier": "SB 485",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/9090a484-a2e5-4a20-b02d-633ecb32cd60",
-      "openstates_url": "https://openstates.org/tx/bills/89R/SB2373/",
+      "openstates_id": "ocd-bill/e07a00ef-399b-461e-8e89-3bb094698659",
+      "openstates_url": "https://openstates.org/tx/bills/90R/SB485/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to financial exploitation or financial abuse using artificially generated media or phishing communications; providing a civil penalty; creating a criminal offense."
+      "title": "Relating to the use of artificial intelligence systems by residential property and personal automobile insurers."
     },
     {
       "agent_confidence": 0.25,
@@ -2358,23 +3835,23 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 441",
+      "identifier": "SB 517",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/be66ee18-8643-411e-9718-c3e5bbff22ee",
-      "openstates_url": "https://openstates.org/tx/bills/89R/SB441/",
+      "openstates_id": "ocd-bill/372980c8-781b-46d6-949d-22a6b6e3139c",
+      "openstates_url": "https://openstates.org/tx/bills/90R/SB517/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to criminal and civil liability related to sexually explicit media and artificial intimate visual material; creating a criminal offense; increasing a criminal penalty."
+      "title": "Relating to regulation of the instructional use of artificial intelligence by a faculty member employed by a public institution of higher education; authorizing administrative penalties."
     },
     {
       "agent_confidence": 0.25,
@@ -2382,26 +3859,26 @@
         "ai-classification-unavailable",
         "official-source-verification-required"
       ],
-      "automation_generated_at": "2026-10-25T16:34:47Z",
+      "automation_generated_at": "2026-12-25T19:59:05Z",
       "automation_workflow": "sunday-discovery",
       "classification": "unreviewed",
-      "identifier": "SB 815",
+      "identifier": "SB 594",
       "jurisdiction": "tx",
       "jurisdiction_level": "state",
       "matched_queries": [
         "\"artificial intelligence\""
       ],
       "official_source_required": true,
-      "openstates_id": "ocd-bill/a3b948f5-483f-4aed-a9c0-d6462ff656a3",
-      "openstates_url": "https://openstates.org/tx/bills/89R/SB815/",
+      "openstates_id": "ocd-bill/71ed0754-03d0-49c3-89c0-acdb1729dee8",
+      "openstates_url": "https://openstates.org/tx/bills/90R/SB594/",
       "requires_human_review": true,
       "review_status": "unverified_candidate",
-      "session": "89R",
+      "session": "90R",
       "state": "tx",
-      "title": "Relating to the use of certain automated systems in, and certain adverse determinations made in connection with, the health benefit claims process."
+      "title": "Relating to the legal status of artificial intelligence systems and to civil liability for harm caused by artificial intelligence systems."
     }
   ],
-  "generated_date": "2026-10-25",
+  "generated_date": "2026-12-25",
   "prompt": "prompts/weekly-relevance-classification.md",
   "review_notice": "Discovery and drafting only. Every candidate requires human review; state candidates also require an official state source."
 }
